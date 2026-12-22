@@ -1,0 +1,26 @@
+/log info "Loading GS IPv6 Address List"
+/ipv6 firewall address-list
+:do { add list=GS address=2401:b60:1d50::/44 } on-error={}
+:do { add list=GS address=2602:814:fd64::/46 } on-error={}
+:do { add list=GS address=2605:59c0:6800::/40 } on-error={}
+:do { add list=GS address=2a04:4e41:4025:9000::/52 } on-error={}
+:do { add list=GS address=2a04:4e41:4035:9000::/52 } on-error={}
+:do { add list=GS address=2a04:4e41:4045:9000::/52 } on-error={}
+:do { add list=GS address=2a04:4e41:4055:9000::/52 } on-error={}
+:do { add list=GS address=2a04:4e41:4065:9000::/52 } on-error={}
+:do { add list=GS address=2a04:4e41:4075:9000::/52 } on-error={}
+:do { add list=GS address=2a04:4e41:4085:9000::/52 } on-error={}
+:do { add list=GS address=2a07:d887:5900::/40 } on-error={}
+:do { add list=GS address=2a09:bac4:2c8::/45 } on-error={}
+:do { add list=GS address=2a09:bac4:12c8::/45 } on-error={}
+:do { add list=GS address=2a0d:2684:5a::/48 } on-error={}
+:do { add list=GS address=2a0e:4001:905::/48 } on-error={}
+:do { add list=GS address=2a0e:4001:9ff:cf::/64 } on-error={}
+:do { add list=GS address=2a0f:1cc1:fd70::/44 } on-error={}
+:do { add list=GS address=2a10:24c0:bbd4::/48 } on-error={}
+:do { add list=GS address=2a10:24c0:de3c::/48 } on-error={}
+:do { add list=GS address=2a10:24c4:ac40::/44 } on-error={}
+:do { add list=GS address=2a10:24c4:ec40::/44 } on-error={}
+:do { add list=GS address=2a10:fa81:1859::/48 } on-error={}
+:do { add list=GS address=2a13:b487:5034::/48 } on-error={}
+:do { add list=GS address=2a14:67c1:b658::/48 } on-error={}

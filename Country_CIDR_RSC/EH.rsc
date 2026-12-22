@@ -1,0 +1,16 @@
+/log info "Loading EH IPv4 Address List"
+/ip firewall address-list
+:do { add list=EH address=104.28.9.164/31 } on-error={}
+:do { add list=EH address=104.28.9.166/32 } on-error={}
+:do { add list=EH address=136.22.14.107/32 } on-error={}
+:do { add list=EH address=136.23.26.86/32 } on-error={}
+:do { add list=EH address=140.248.57.65/32 } on-error={}
+:do { add list=EH address=140.248.58.65/32 } on-error={}
+:do { add list=EH address=140.248.59.65/32 } on-error={}
+:do { add list=EH address=140.248.60.65/32 } on-error={}
+:do { add list=EH address=140.248.61.65/32 } on-error={}
+:do { add list=EH address=140.248.62.65/32 } on-error={}
+:do { add list=EH address=140.248.63.65/32 } on-error={}
+:do { add list=EH address=162.120.131.57/32 } on-error={}
+:do { add list=EH address=162.120.204.70/32 } on-error={}
+:do { add list=EH address=162.120.213.3/32 } on-error={}

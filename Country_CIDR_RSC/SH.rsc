@@ -1,0 +1,26 @@
+/log info "Loading SH IPv4 Address List"
+/ip firewall address-list
+:do { add list=SH address=80.73.219.0/24 } on-error={}
+:do { add list=SH address=80.73.220.0/22 } on-error={}
+:do { add list=SH address=91.232.129.0/24 } on-error={}
+:do { add list=SH address=91.232.198.0/24 } on-error={}
+:do { add list=SH address=91.232.208.0/24 } on-error={}
+:do { add list=SH address=91.232.235.0/24 } on-error={}
+:do { add list=SH address=104.28.13.16/31 } on-error={}
+:do { add list=SH address=104.28.13.18/32 } on-error={}
+:do { add list=SH address=136.22.16.189/32 } on-error={}
+:do { add list=SH address=136.23.5.107/32 } on-error={}
+:do { add list=SH address=140.248.57.198/32 } on-error={}
+:do { add list=SH address=140.248.58.198/32 } on-error={}
+:do { add list=SH address=140.248.59.198/32 } on-error={}
+:do { add list=SH address=140.248.60.198/32 } on-error={}
+:do { add list=SH address=140.248.61.198/32 } on-error={}
+:do { add list=SH address=140.248.62.198/32 } on-error={}
+:do { add list=SH address=140.248.63.198/32 } on-error={}
+:do { add list=SH address=144.79.167.97/32 } on-error={}
+:do { add list=SH address=144.79.167.102/32 } on-error={}
+:do { add list=SH address=144.79.167.107/32 } on-error={}
+:do { add list=SH address=162.120.161.204/32 } on-error={}
+:do { add list=SH address=162.120.206.15/32 } on-error={}
+:do { add list=SH address=162.120.214.14/32 } on-error={}
+:do { add list=SH address=179.64.106.0/23 } on-error={}

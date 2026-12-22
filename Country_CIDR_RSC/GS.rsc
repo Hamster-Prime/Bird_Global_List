@@ -1,0 +1,12 @@
+/log info "Loading GS IPv4 Address List"
+/ip firewall address-list
+:do { add list=GS address=104.28.10.101/32 } on-error={}
+:do { add list=GS address=104.28.10.102/31 } on-error={}
+:do { add list=GS address=140.248.57.89/32 } on-error={}
+:do { add list=GS address=140.248.58.89/32 } on-error={}
+:do { add list=GS address=140.248.59.89/32 } on-error={}
+:do { add list=GS address=140.248.60.89/32 } on-error={}
+:do { add list=GS address=140.248.61.89/32 } on-error={}
+:do { add list=GS address=140.248.62.89/32 } on-error={}
+:do { add list=GS address=140.248.63.89/32 } on-error={}
+:do { add list=GS address=179.64.28.0/23 } on-error={}
