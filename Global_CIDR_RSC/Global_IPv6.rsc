@@ -114,9 +114,6 @@
 :do { add list=Global address=2409:3000::/20 } on-error={}
 :do { add list=Global address=2409:2800::/21 } on-error={}
 :do { add list=Global address=2409::/20 } on-error={}
-:do { add list=Global address=2408:c000::/18 } on-error={}
-:do { add list=Global address=2408:a000::/19 } on-error={}
-:do { add list=Global address=2408:9000::/20 } on-error={}
 :do { add list=Global address=2408::/18 } on-error={}
 :do { add list=Global address=2408:7000::/20 } on-error={}
 :do { add list=Global address=2408:6800::/21 } on-error={}
